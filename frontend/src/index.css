@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  /* Dark Theme Colors */
+  --color-primary: #f43f5e;
+  --color-secondary: #6366f1;
+  --color-accent: #22d3ee;
+  --color-background: #0f0f13;
+  --color-surface: #1a1a24;
+  --color-surface-elevated: #252532;
+  --color-text: #f1f5f9;
+  --color-text-muted: #94a3b8;
+  --color-border: #2e2e3a;
+  --font-sans: "Inter", "system-ui", "sans-serif";
+}
+
+:root {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f13 0%, #1a1a24 100%);
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a24;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a3a4a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4a4a5a;
+}
+
+/* Glassmorphism effect for dark mode */
+.glass {
+  background: rgba(26, 26, 36, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}

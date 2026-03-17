@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+numpy
+tensorflow
+python-multipart
+twilio
+python-dotenv
+sqlalchemy
+scipy
+wfdb
+opencv-python
+pymupdf
+google-generativeai
+openai
+httpx
+pyserial
+websockets

@@ -1,0 +1,6 @@
+captured_sessions/*.json
+__pycache__/
+*.pyc
+.env
+heart_attack.db
+uploads/

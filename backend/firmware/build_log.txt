@@ -1,0 +1,78 @@
+﻿Processing esp32dev (platform: espressif32; board: esp32dev; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32dev.html
+PLATFORM: Espressif 32 (6.13.0) > Espressif ESP32 Dev Module
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.41100.0 (4.11.0) 
+ - toolchain-xtensa-esp32 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 34 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- WebSockets @ 2.7.3
+|-- WiFi @ 2.0.0
+Building in release mode
+Building .pio\build\esp32dev\bootloader.bin
+platformio.exe : 
+Traceback (most recent 
+call last):
+At line:1 char:1
++ & "$env:USERPROFILE\.
+platformio\penv\Scripts
+\platformio.exe" run 
+2>&1 ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Traceback (mo   
+ st recent call las    
+t)::String) [], Re    
+moteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+  File 
+"C:\Users\Saurav Karuna
+karan\.platformio\packa
+ges\tool-esptoolpy\espt
+ool.py", line 41, in 
+<module>
+    import esptool
+  File 
+"C:\Users\Saurav Karuna
+karan\.platformio\packa
+ges\tool-esptoolpy\espt
+ool\__init__.py", line 
+42, in <module>
+    from 
+esptool.bin_image 
+import intel_hex_to_bin
+  File 
+"C:\Users\Saurav Karuna
+karan\.platformio\packa
+ges\tool-esptoolpy\espt
+ool\bin_image.py", 
+line 16, in <module>
+    from intelhex 
+import HexRecordError, 
+IntelHex
+ModuleNotFoundError: 
+No module named 
+'intelhex'
+Compiling .pio\build\esp32dev\lib6ef\WiFi\WiFiClient.cpp.o
+*** [.pio\build\esp32de
+v\bootloader.bin] 
+Error 1
+=======================
+=== [FAILED] Took 7.22 
+seconds ===============
+===========
